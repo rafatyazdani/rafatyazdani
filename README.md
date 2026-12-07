@@ -61,7 +61,6 @@ Each artifact in the stack above implements one or more of these gaps.
 - **CISA** — May 2020
 - **CCSK** — August 2020
 - **AWS Certified Cloud Practitioner** — November 2022
-- **B.B.A. Accounting + Minor in MIS** — University of Texas at Austin, McCombs School of Business
 
 ## Stack
 
