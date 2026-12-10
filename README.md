@@ -3,6 +3,7 @@
 **I design decision systems that translate security risk into business action.**
 
 CPA · CISSP · CISA · CCSK · AWS Certified · 11+ years in security strategy, cyber risk quantification, and audit
+
 Currently: Security Strategy Manager, Accenture Security
 
 ---
